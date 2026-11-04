@@ -1,23 +1,8 @@
 <img width="736" height="414" alt="_ (1)" src="https://github.com/user-attachments/assets/ee6b1ef7-19f8-48f7-9f2a-10105a5fbb46" />
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nicolas Braine</h1>
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=NickBr4ine">
-    <img src="https://komarev.com/ghpvc/?username=NickBr4ine&label=Profile%20views&color=00FFFF&style=flat-square" alt="NickBr4ine's profile views" />
-  </a>
-</p>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/NickBr4ine">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=NickBr4ine&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="NickBr4ine's GitHub Stats" />
-  </a>
-</br>
-  <img src="https://streak-stats.demolab.com/?user=NickBr4ine&theme=dark&hide_border=true&cache_seconds=86400" alt="NickBr4ine's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=NickBr4ine&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Nicolas Braine's GitHub Trophies" />
-</p>
+
 
 
 ## 🛠️ Languages & Tools
