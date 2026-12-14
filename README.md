@@ -1,15 +1,11 @@
 # Nicolas Braine
 
-I build web applications in TypeScript, from interactive charts in React to the Node.js APIs that power them.
-
-## Selected projects
-
-**[ChartFlow-AI](https://github.com/NickBr4ine/ChartFlow-AI)**  
-An educational dashboard for exploring cryptocurrency prices. Users can switch timeframes and overlay moving averages on candlestick charts. A NestJS API calculates the averages for each selected period.
-
-**[HabitQuest](https://github.com/NickBr4ine/HabitQuest)** · Early stage  
-The initial setup includes a React frontend built with Vite and a Fastify server that logs incoming requests.
-
-## Contact
+I'm a **full-stack developer based in Brazil**. I build web applications in **TypeScript**, with a focus on backend development and automated testing.
 
 [LinkedIn](https://www.linkedin.com/in/nicolas-braine-1a683021b/) · [Email](mailto:brainenicolas@gmail.com)
+
+## How I work
+
+- **Backend** — I build Node.js APIs with NestJS, validate requests with Zod, and keep business rules separate from HTTP handlers.
+- **Testing** — I write Jest tests for edge cases, such as invalid input or too little data to complete a calculation.
+- **Frontend** — I build React interfaces that make it clear when data is loading or a request has failed.
